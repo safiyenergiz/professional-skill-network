@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PostItem</class>
+ <widget class="QWidget" name="PostItem">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+    QWidget#PostItem { background-color: #1e1e1e; border: 1px solid #333; border-radius: 10px; }
+    QLabel { color: #ffffff; border: none; }
+   </string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="spacing"><number>12</number></property>
+   <property name="leftMargin"><number>15</number></property>
+   <property name="topMargin"><number>15</number></property>
+   <property name="rightMargin"><number>15</number></property>
+   <property name="bottomMargin"><number>15</number></property>
+   <item>
+    <layout class="QHBoxLayout" name="headerLayout">
+     <item>
+      <widget class="QLabel" name="lbl_user">
+       <property name="font"><font><pointsize>11</pointsize><weight>75</weight><bold>true</bold></font></property>
+       <property name="styleSheet"><string notr="true">color: #ffffff; font-size: 14px;</string></property>
+       <property name="text"><string>Full Name</string></property>
+      </widget>
+     </item>
+     <item><spacer name="horizontalSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item>
+      <widget class="QLabel" name="lbl_date">
+       <property name="styleSheet"><string notr="true">color: #888; font-size: 11px;</string></property>
+       <property name="text"><string>Date</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_content">
+     <property name="text"><string>Post content text here...</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+     <property name="styleSheet"><string notr="true">font-size: 13px; color: #dcdcdc;</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lbl_image">
+     <property name="minimumSize"><size><width>0</width><height>200</height></size></property>
+     <property name="styleSheet"><string notr="true">background-color: #000000; border-radius: 5px;</string></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="footerLayout">
+     <item><spacer name="spacer_bottom"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+     <item>
+      <widget class="QPushButton" name="btn_selectPost">
+       <property name="minimumSize"><size><width>100</width><height>35</height></size></property>
+       <property name="styleSheet">
+        <string notr="true">
+         QPushButton { background-color: #0a66c2; color: white; border-radius: 17px; font-weight: bold; border: none; }
+         QPushButton:hover { background-color: #084d91; }
+        </string>
+       </property>
+       <property name="text"><string>Select Post</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_comments">
+       <property name="minimumSize"><size><width>130</width><height>35</height></size></property>
+       <property name="styleSheet">
+        <string notr="true">
+         QPushButton { background-color: #333333; color: white; border-radius: 17px; border: 1px solid #555; font-weight: bold; }
+         QPushButton:hover { background-color: #444444; border: 1px solid #00aaff; }
+        </string>
+       </property>
+       <property name="text"><string>Yorumları Gör</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+</ui>
